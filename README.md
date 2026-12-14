@@ -1,5 +1,5 @@
 # Employee Engagement & Attrition Analysis
-**Created by:** Bhoomika Yadav | **Level:** Beginner
+**Created by:** Bhoomika Yadav
 
 ## Files
 - `employee_dataset.csv` — 180 fictional employee records.
