@@ -1,0 +1,181 @@
+Employee_ID,Department,Job_Role,Age,Tenure_Years,Annual_Salary_INR,Job_Satisfaction_1_to_5,Work_Life_Balance_1_to_5,Manager_Support_1_to_5,Growth_Opportunity_1_to_5,Overtime,Training_Hours_Last_Year,Attrition
+EMP001,Finance,Accountant,30,6.0,692958,4,2,4,1,No,7,No
+EMP002,Operations,Operations Associate,42,7.3,993445,4,2,3,3,Yes,2,No
+EMP003,Finance,Accountant,33,1.6,378233,2,5,3,3,Yes,8,Yes
+EMP004,Customer Support,Support Associate,48,3.2,363737,4,2,5,3,No,8,No
+EMP005,Sales,Account Manager,24,8.9,441630,4,2,2,4,No,8,No
+EMP006,Operations,Operations Associate,50,5.7,882117,4,3,4,4,No,2,No
+EMP007,Technology,Product Support Analyst,48,0.9,799927,2,1,2,1,No,6,No
+EMP008,Technology,Product Support Analyst,22,5.8,673655,1,2,3,3,No,5,Yes
+EMP009,Customer Support,Quality Analyst,34,6.1,689300,3,3,3,3,No,8,No
+EMP010,Technology,Product Support Analyst,47,6.9,334303,2,2,3,2,No,8,No
+EMP011,Human Resources,L&D Associate,29,6.1,407597,3,3,5,3,No,8,No
+EMP012,Sales,Account Manager,27,0.9,660897,3,3,3,5,No,0,No
+EMP013,Technology,Product Support Analyst,36,3.4,551566,1,4,4,4,No,2,No
+EMP014,Finance,Accountant,39,3.4,581284,2,5,4,3,No,5,No
+EMP015,Sales,Sales Executive,29,7.2,678485,3,2,3,3,No,8,No
+EMP016,Technology,Product Support Analyst,26,0.4,970471,4,3,3,4,No,1,No
+EMP017,Sales,Account Manager,47,4.8,1017782,4,3,2,4,No,7,No
+EMP018,Customer Support,Quality Analyst,27,4.1,840197,2,2,3,4,No,7,Yes
+EMP019,Customer Support,Support Associate,47,2.1,1027821,5,1,5,5,No,0,No
+EMP020,Sales,Account Manager,39,8.0,794687,3,3,3,2,No,0,No
+EMP021,Technology,IT Analyst,40,5.7,737943,2,1,3,3,Yes,6,No
+EMP022,Technology,Product Support Analyst,24,8.1,686368,5,2,1,3,Yes,6,No
+EMP023,Technology,IT Analyst,27,0.4,376536,3,3,3,2,Yes,6,No
+EMP024,Technology,Product Support Analyst,28,7.1,498115,3,4,4,2,No,4,Yes
+EMP025,Operations,Operations Associate,47,6.3,522208,4,2,3,3,No,8,No
+EMP026,Technology,Product Support Analyst,44,6.2,639312,2,2,3,3,No,1,Yes
+EMP027,Customer Support,Support Associate,32,1.4,1096526,3,3,2,2,No,6,No
+EMP028,Operations,Operations Associate,27,0.5,359418,5,2,5,2,No,5,No
+EMP029,Finance,Financial Analyst,29,8.0,684286,5,4,4,2,No,4,No
+EMP030,Sales,Account Manager,44,4.0,470232,2,4,2,2,No,8,No
+EMP031,Finance,Financial Analyst,34,5.5,351630,5,5,3,3,Yes,3,No
+EMP032,Finance,Financial Analyst,39,6.3,995492,3,3,3,1,Yes,0,No
+EMP033,Human Resources,HR Executive,39,5.2,637918,2,3,2,2,No,7,No
+EMP034,Operations,Operations Associate,42,2.9,564084,3,5,3,3,No,7,No
+EMP035,Human Resources,L&D Associate,35,7.3,596537,5,2,3,4,No,6,No
+EMP036,Technology,Product Support Analyst,32,1.5,732457,4,4,1,4,No,6,Yes
+EMP037,Technology,Product Support Analyst,43,2.5,718960,4,3,4,4,No,2,No
+EMP038,Sales,Sales Executive,47,2.0,984723,3,2,2,3,No,5,No
+EMP039,Customer Support,Support Associate,31,7.0,1085386,2,3,2,3,Yes,0,Yes
+EMP040,Technology,IT Analyst,31,0.6,1050601,4,4,2,4,Yes,4,Yes
+EMP041,Sales,Sales Executive,27,7.0,682336,4,1,4,1,No,7,Yes
+EMP042,Technology,Product Support Analyst,28,4.1,829825,2,4,4,2,No,7,No
+EMP043,Customer Support,Quality Analyst,31,4.3,841754,2,3,2,3,No,0,No
+EMP044,Customer Support,Quality Analyst,49,2.7,1023934,3,4,3,2,Yes,1,No
+EMP045,Customer Support,Support Associate,47,4.0,435591,3,3,2,2,No,5,No
+EMP046,Human Resources,HR Executive,29,1.2,561644,2,3,4,3,No,0,Yes
+EMP047,Human Resources,L&D Associate,43,6.2,1082997,2,3,4,4,No,0,No
+EMP048,Technology,Product Support Analyst,29,5.4,1093568,2,3,3,1,Yes,5,No
+EMP049,Finance,Accountant,42,5.0,987893,2,3,3,3,No,5,Yes
+EMP050,Human Resources,Recruiter,47,6.9,428405,3,3,2,1,Yes,7,No
+EMP051,Technology,Product Support Analyst,26,6.1,757102,4,2,4,2,No,5,No
+EMP052,Finance,Financial Analyst,46,3.0,659181,5,2,2,4,No,3,No
+EMP053,Technology,Product Support Analyst,42,4.9,579465,5,2,5,5,No,2,No
+EMP054,Technology,Product Support Analyst,43,8.6,407306,4,3,1,1,Yes,1,No
+EMP055,Customer Support,Quality Analyst,40,5.8,696775,2,4,3,2,No,5,No
+EMP056,Operations,Team Lead,33,3.3,374629,3,1,4,2,Yes,2,Yes
+EMP057,Technology,Product Support Analyst,34,8.0,448743,4,3,3,2,Yes,4,No
+EMP058,Operations,Team Lead,32,8.9,978997,2,3,2,3,No,8,Yes
+EMP059,Human Resources,Recruiter,48,6.1,395072,4,3,4,5,No,4,No
+EMP060,Sales,Sales Executive,47,4.1,496825,4,4,3,2,No,3,No
+EMP061,Operations,Team Lead,42,1.3,780717,3,2,1,4,No,2,Yes
+EMP062,Finance,Accountant,34,4.1,550808,4,2,4,3,No,8,No
+EMP063,Customer Support,Quality Analyst,37,4.6,672534,3,2,4,3,No,6,No
+EMP064,Operations,Team Lead,26,0.4,1004626,3,3,3,1,Yes,4,No
+EMP065,Finance,Accountant,26,6.3,571727,2,2,4,2,No,6,No
+EMP066,Finance,Financial Analyst,48,0.7,557589,4,3,3,3,No,2,Yes
+EMP067,Sales,Account Manager,25,7.1,930456,3,3,4,3,No,1,No
+EMP068,Sales,Account Manager,26,7.6,854051,2,2,5,3,No,5,No
+EMP069,Sales,Sales Executive,26,8.2,573386,1,3,5,4,Yes,0,No
+EMP070,Technology,IT Analyst,39,8.2,895690,3,3,4,3,No,0,No
+EMP071,Finance,Financial Analyst,31,0.4,389110,3,5,3,4,No,1,No
+EMP072,Technology,Product Support Analyst,38,4.2,870426,2,2,2,3,Yes,0,No
+EMP073,Technology,IT Analyst,33,3.9,853383,3,2,2,3,No,4,No
+EMP074,Operations,Team Lead,29,2.8,849690,4,3,4,3,No,1,No
+EMP075,Customer Support,Quality Analyst,43,0.6,663462,3,3,5,1,No,1,No
+EMP076,Customer Support,Support Associate,25,7.5,932104,4,5,3,4,No,2,No
+EMP077,Sales,Account Manager,47,8.7,534214,4,4,4,4,No,6,No
+EMP078,Human Resources,Recruiter,43,1.5,1088053,4,3,4,2,No,2,No
+EMP079,Operations,Operations Associate,46,0.3,477648,3,3,3,2,No,0,No
+EMP080,Technology,Product Support Analyst,33,3.3,672914,4,3,4,2,No,5,No
+EMP081,Human Resources,L&D Associate,40,2.9,310082,3,2,3,5,Yes,4,No
+EMP082,Technology,Product Support Analyst,49,5.1,550853,5,3,4,3,No,8,No
+EMP083,Customer Support,Support Associate,47,6.4,939238,3,4,3,2,No,2,No
+EMP084,Customer Support,Quality Analyst,35,8.9,347218,4,3,4,3,Yes,6,No
+EMP085,Sales,Account Manager,33,3.0,992358,4,4,4,3,No,7,No
+EMP086,Sales,Account Manager,49,2.1,817501,3,4,4,4,No,2,Yes
+EMP087,Technology,Product Support Analyst,28,6.1,500327,4,5,3,4,No,2,No
+EMP088,Technology,IT Analyst,43,1.7,420227,3,4,3,2,No,3,No
+EMP089,Customer Support,Quality Analyst,35,2.1,1017332,4,4,3,2,No,7,Yes
+EMP090,Technology,IT Analyst,24,4.0,981677,4,4,3,3,No,2,No
+EMP091,Human Resources,L&D Associate,39,6.4,478458,3,5,3,2,Yes,0,No
+EMP092,Sales,Sales Executive,37,6.6,392814,3,4,4,2,No,7,No
+EMP093,Technology,Product Support Analyst,44,5.1,453374,2,3,4,3,No,4,No
+EMP094,Technology,Product Support Analyst,39,5.4,382896,3,3,3,2,No,6,No
+EMP095,Sales,Sales Executive,39,2.6,747228,2,2,3,3,Yes,0,No
+EMP096,Finance,Accountant,48,4.8,1004853,3,2,4,2,Yes,0,No
+EMP097,Customer Support,Quality Analyst,22,0.3,885324,4,2,3,4,Yes,3,Yes
+EMP098,Human Resources,HR Executive,36,5.9,835389,4,2,3,2,Yes,2,No
+EMP099,Operations,Team Lead,24,7.2,311191,3,4,3,4,Yes,2,Yes
+EMP100,Human Resources,Recruiter,24,0.3,1056215,4,4,3,3,Yes,5,No
+EMP101,Human Resources,HR Executive,43,5.3,1035131,4,4,4,3,No,6,No
+EMP102,Finance,Accountant,33,8.6,643642,2,2,5,4,Yes,4,No
+EMP103,Sales,Account Manager,44,3.1,800130,5,3,5,4,Yes,5,No
+EMP104,Human Resources,Recruiter,25,0.9,1012401,3,3,2,4,No,8,Yes
+EMP105,Finance,Accountant,50,6.3,464619,3,3,2,1,No,7,No
+EMP106,Sales,Account Manager,44,8.9,1062949,2,4,5,2,Yes,3,No
+EMP107,Human Resources,Recruiter,22,7.9,1093383,3,2,2,3,No,2,No
+EMP108,Sales,Account Manager,47,0.8,306176,2,3,4,3,No,5,No
+EMP109,Finance,Accountant,30,3.3,652955,2,5,4,3,No,6,No
+EMP110,Sales,Sales Executive,30,1.9,1074304,4,3,4,2,No,3,No
+EMP111,Operations,Operations Associate,25,0.7,322677,3,2,3,4,Yes,5,No
+EMP112,Technology,IT Analyst,49,1.0,395272,3,5,3,2,No,1,No
+EMP113,Technology,Product Support Analyst,33,7.6,653746,4,3,4,3,No,6,No
+EMP114,Human Resources,HR Executive,27,6.7,329589,3,4,2,4,No,7,No
+EMP115,Human Resources,HR Executive,23,4.7,626374,3,3,3,4,No,2,No
+EMP116,Technology,IT Analyst,35,5.7,342693,1,2,3,4,Yes,7,Yes
+EMP117,Customer Support,Quality Analyst,25,8.9,908188,2,4,4,2,No,4,No
+EMP118,Customer Support,Quality Analyst,38,4.4,724705,1,4,3,3,Yes,2,No
+EMP119,Customer Support,Quality Analyst,28,5.4,479687,4,4,3,3,Yes,3,No
+EMP120,Finance,Accountant,30,4.8,491562,2,4,3,4,Yes,0,Yes
+EMP121,Sales,Sales Executive,37,5.1,926164,3,3,4,4,Yes,6,No
+EMP122,Customer Support,Quality Analyst,35,1.6,633824,3,1,4,2,Yes,2,No
+EMP123,Finance,Accountant,27,0.4,937359,4,3,3,2,Yes,4,Yes
+EMP124,Customer Support,Quality Analyst,35,5.2,754684,5,2,5,5,No,1,No
+EMP125,Customer Support,Support Associate,41,0.2,862033,5,4,3,2,No,8,No
+EMP126,Technology,IT Analyst,23,1.5,327734,2,2,5,3,No,1,No
+EMP127,Finance,Financial Analyst,34,4.1,345284,2,4,3,4,Yes,2,No
+EMP128,Operations,Team Lead,23,2.0,696079,4,2,4,4,No,8,No
+EMP129,Sales,Sales Executive,43,3.6,517814,3,3,2,2,No,7,Yes
+EMP130,Technology,IT Analyst,36,7.9,956766,3,4,3,3,Yes,1,Yes
+EMP131,Technology,Product Support Analyst,23,1.0,688859,5,2,3,2,No,1,No
+EMP132,Technology,Product Support Analyst,34,5.5,359271,3,4,4,3,No,3,No
+EMP133,Sales,Account Manager,30,7.3,599708,5,3,4,2,No,0,No
+EMP134,Sales,Sales Executive,29,6.3,390815,4,3,4,2,No,0,No
+EMP135,Finance,Accountant,49,0.4,456005,4,3,4,3,Yes,0,No
+EMP136,Human Resources,L&D Associate,41,8.7,940428,5,4,2,3,Yes,7,No
+EMP137,Human Resources,Recruiter,44,3.2,919790,4,2,5,3,No,7,Yes
+EMP138,Sales,Sales Executive,26,7.4,409212,1,4,3,1,No,7,No
+EMP139,Operations,Team Lead,32,7.0,1042309,3,2,3,4,Yes,5,Yes
+EMP140,Human Resources,Recruiter,29,2.8,615295,4,3,2,4,No,2,No
+EMP141,Human Resources,HR Executive,44,6.8,911450,3,3,2,2,No,6,Yes
+EMP142,Human Resources,HR Executive,31,7.7,581429,3,3,3,2,No,6,No
+EMP143,Finance,Financial Analyst,39,6.1,512389,1,3,3,4,No,6,Yes
+EMP144,Sales,Sales Executive,43,6.2,577770,5,3,3,4,Yes,4,No
+EMP145,Operations,Operations Associate,50,7.8,852097,4,2,5,3,No,3,No
+EMP146,Technology,IT Analyst,45,2.2,904814,3,2,3,4,No,8,No
+EMP147,Customer Support,Quality Analyst,44,1.2,796406,4,5,4,2,No,1,No
+EMP148,Operations,Team Lead,39,7.4,734360,3,3,3,2,Yes,7,No
+EMP149,Technology,Product Support Analyst,33,3.1,943539,2,2,3,3,No,8,Yes
+EMP150,Human Resources,HR Executive,36,8.5,660648,4,2,3,1,No,8,No
+EMP151,Technology,Product Support Analyst,45,1.3,469303,3,3,3,3,No,2,No
+EMP152,Customer Support,Quality Analyst,41,6.7,529855,2,2,2,2,Yes,2,Yes
+EMP153,Operations,Operations Associate,44,5.4,885404,1,4,4,3,No,6,Yes
+EMP154,Customer Support,Quality Analyst,37,2.5,801873,3,5,4,2,No,4,No
+EMP155,Finance,Financial Analyst,33,5.6,887648,3,3,4,3,No,1,Yes
+EMP156,Sales,Sales Executive,36,7.8,792148,2,2,1,3,No,7,No
+EMP157,Finance,Accountant,40,5.8,1064206,3,2,5,4,No,8,No
+EMP158,Finance,Financial Analyst,31,6.6,1065790,3,4,3,4,Yes,4,No
+EMP159,Technology,Product Support Analyst,43,7.1,708420,4,3,4,5,Yes,5,Yes
+EMP160,Customer Support,Quality Analyst,23,8.3,393422,4,2,4,4,Yes,2,Yes
+EMP161,Technology,IT Analyst,50,6.2,341207,4,4,3,1,Yes,7,No
+EMP162,Technology,IT Analyst,47,2.2,586120,5,2,3,2,No,0,No
+EMP163,Finance,Financial Analyst,33,5.2,347196,4,2,4,3,No,0,No
+EMP164,Operations,Team Lead,46,5.9,754883,5,5,4,4,No,8,Yes
+EMP165,Customer Support,Quality Analyst,30,3.6,711479,4,3,3,4,Yes,8,No
+EMP166,Finance,Financial Analyst,43,8.1,955083,1,4,3,3,Yes,8,Yes
+EMP167,Technology,IT Analyst,26,5.1,573630,4,1,2,4,No,8,No
+EMP168,Operations,Operations Associate,29,1.1,851262,3,4,3,2,No,1,Yes
+EMP169,Sales,Account Manager,30,8.9,400662,4,3,4,4,No,8,No
+EMP170,Sales,Sales Executive,30,6.5,826127,5,2,3,4,No,6,No
+EMP171,Operations,Operations Associate,39,5.2,822970,2,3,4,3,Yes,0,Yes
+EMP172,Technology,IT Analyst,43,4.0,674153,4,3,2,4,Yes,1,No
+EMP173,Customer Support,Support Associate,48,3.4,606329,4,4,3,3,Yes,3,No
+EMP174,Technology,Product Support Analyst,44,3.2,980995,4,3,3,2,No,5,Yes
+EMP175,Human Resources,L&D Associate,30,0.9,383400,4,2,3,4,No,0,Yes
+EMP176,Operations,Team Lead,36,7.6,1099399,1,2,4,3,Yes,0,Yes
+EMP177,Technology,IT Analyst,32,5.9,797625,4,2,2,4,No,2,No
+EMP178,Finance,Financial Analyst,49,3.2,480902,2,3,3,4,Yes,6,Yes
+EMP179,Human Resources,HR Executive,40,1.7,678487,2,3,4,4,No,6,Yes
+EMP180,Customer Support,Support Associate,23,1.0,573356,3,4,3,5,No,7,No
